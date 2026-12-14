@@ -237,3 +237,4 @@ html,body{margin:0;padding:0;height:100%;overflow:hidden;
 .appr-item button:hover{background:#3a5f9b;}
 .dir-div{padding:8px;border-bottom:1px solid #2a3f6b;font-size:13px;}
 .hint{color:#888;font-size:12px;padding:10px;text-align:center;}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}}
