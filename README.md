@@ -58,3 +58,15 @@ data/agents.json   # 267 agent + posisi meja
   di-spawn per perintah — sisanya tampil ambient (bukan dummy disamarkan live).
 - Deploy referensi: VM (port 8092) → publik via SSH reverse tunnel ke STB →
   Cloudflare Tunnel path `/kantorv3/*`.
+
+## Contributing
+
+Contributions are welcome — please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md). Questions and ideas: [GitHub Discussions](https://github.com/SofyanEkaFebriyanto/kantor-ai/discussions).
+
+## Security
+
+Please report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
